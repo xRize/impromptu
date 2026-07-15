@@ -1,0 +1,24 @@
+# Build output
+/bin/
+
+# Generated application output
+/optimized.md
+
+# Go tooling
+*.test
+*.out
+
+# Local configuration and environment files
+.env
+.env.*
+!.env.example
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS metadata
+.DS_Store
+Thumbs.db
