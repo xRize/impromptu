@@ -1,12 +1,12 @@
 # impromptu
 
 ```
- _                                  
-(_) _ __ ___   _ __  _ __ ___  _ __ 
-| || '_ ` _ \ | '_ \| '__/ _ \| '_ \
-| || | | | | || |_) | | | (_) | |_) |
-|_||_| |_| |_| .__/|_|  \___/| .__/ 
-             |_|             |_|    
+.__                                            __
+|__| _____ _____________  ____   _____ _______/  |_ __ __
+|  |/     \____ \_  __ \/  _ \ /     \____ \   __\  |  \
+|  |  Y Y  \  |_> >  | \(  <_> )  Y Y  \  |_> >  | |  |  /
+|__|__|_|  /   __/|__|   \____/|__|_|  /   __/|__| |____/
+         \/|__|                      \/|__|
 ```
 
 A Go + Bubble Tea TUI prompt optimizer. Open the app, start typing a prompt, and
@@ -31,7 +31,7 @@ requirements, deliverables, constraints, and success criteria.
 Clone the repository first:
 
 ```bash
-git clone https://github.com/andrei/impromptu.git
+git clone https://github.com/xRize/impromptu.git
 cd impromptu
 ```
 
@@ -56,7 +56,7 @@ Make sure `$GOPATH/bin` is on your `PATH`.
 ### Option 3: `go install`
 
 ```bash
-go install github.com/andrei/impromptu@main
+go install github.com/xRize/impromptu@main
 ```
 
 Make sure the Go install directory is on your `PATH`.

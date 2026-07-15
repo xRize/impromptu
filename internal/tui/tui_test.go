@@ -1,12 +1,26 @@
 package tui
 
 import (
+	"strings"
 	"testing"
 
 	tea "charm.land/bubbletea/v2"
 
 	"github.com/andrei/impromptu/internal/scanner"
 )
+
+func TestLogoASCII(t *testing.T) {
+	expected := `.__                                            __
+|__| _____ _____________  ____   _____ _______/  |_ __ __
+|  |/     \____ \_  __ \/  _ \ /     \____ \   __\  |  \
+|  |  Y Y  \  |_> >  | \(  <_> )  Y Y  \  |_> >  | |  |  /
+|__|__|_|  /   __/|__|   \____/|__|_|  /   __/|__| |____/
+         \/|__|                      \/|__|`
+
+	if strings.TrimSpace(logoASCII) != expected {
+		t.Fatalf("unexpected logo ASCII:\n%s", logoASCII)
+	}
+}
 
 func TestNewInitialState(t *testing.T) {
 	m := New(nil, ".")
@@ -202,4 +216,3 @@ var errSentinel = &testError{}
 type testError struct{}
 
 func (e *testError) Error() string { return "test error" }
-
